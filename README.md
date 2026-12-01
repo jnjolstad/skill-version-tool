@@ -1,1 +1,1 @@
-python -m skillver drift <root>                      # same-named skills that disagree
+python -m skillver snapshot <root> -o snap.json      # save current hashes
