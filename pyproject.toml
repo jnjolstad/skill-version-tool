@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-version-tool"
+version = "0.1.0"
+description = "Detect drift and changes in SKILL.md skills across agent harness folders."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+skillver = "skillver.cli:main"
+
+[tool.setuptools]
+packages = ["skillver"]
